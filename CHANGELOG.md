@@ -3,6 +3,15 @@
 アイデンティティ運用仕様の改版履歴。第8条 8-5 に従い、版番号・更新日・変更内容で管理する。新しい版を上に書く。
 Revision history of the Identity Operating Rules, managed by version, date, and changes (Art. 8-5). Newest first.
 
+## 4.33.0 — 2026-11-29
+
+- 9-6「SNS のプロフィール写真」を足した。(1) head #FFE699 の正方形の中央に、公式SVGのシンプル版マーク(volt)を変形・再着色せずに置く。(2) 円形に切り抜かれても欠けないよう、マーク全体を内接円の内側に収め、円の縁との間に画像の幅の1/20以上の間をとる。この範囲であれば、余白を 3-5 のクリアスペースより狭くしてよい。マークの幅は画像の幅のおよそ7/10を標準とする(400×400px でマークの幅280px、高さ約225px)。(3) 公式SVGと head の地から書き出し、400×400px 以上の正方形とする(媒体の推奨が大きければそれに合わせる)。3-5 に「ただし、SNS のプロフィール写真は 9-6 による。」を足した。
+  Added 9-6 "Social-media profile photos". (1) The simple mark (volt) from the official SVG is centered, undistorted and not recolored, on a head #FFE699 square. (2) So that a circular crop does not cut it, the whole mark stays inside the inscribed circle, at least 1/20 of the image width away from its edge; within that limit the space around the mark may be narrower than the 3-5 clear space. The standard mark width is about 7/10 of the image width (280px wide and about 225px tall in a 400×400px image). (3) The image is exported from the official SVG and the head ground as a square of at least 400×400px (or the platform's recommended size if larger). 3-5 now says "However, social-media profile photos follow 9-6."
+- 経緯:事務所のプロフィール写真(LinkedIn・TikTok で使う、head の地のシンプル版マーク)は、マークが画像の端にほぼ接し、3-5 のクリアスペースを満たしていなかった。本書にはプロフィール写真の決まりがなかった。ユーザーが、円形に切り抜いても欠けない範囲でマークを大きくする形(マークの幅を画像の幅の7/10)を、3-5 の余白どおりの形(マークの幅は約4/10)と比べて選び、本書に書き足すことを 2026-11-29 に決めた。
+  Background: the office's profile photo (the simple mark on a head ground, used on LinkedIn and TikTok) had the mark almost touching the image edges and did not meet the 3-5 clear space, and this document had no rule for profile photos. On 2026-11-29 the user compared a version with the 3-5 clear space (mark about 4/10 of the width) with one that enlarges the mark as far as a circular crop allows (7/10 of the width), chose the latter, and decided to add it to this document.
+- 単一ファイル版を 4.33.0 として生成し、4.32.0 の単一ファイル版を削除した(12-7 (16))。
+  Generated the 4.33.0 single-file edition and removed the 4.32.0 single-file edition (12-7 (16)).
+
 ## 4.32.0 — 2026-11-23
 
 - 9-2 で、ファビコンとアプリアイコンに置く文字を「1文字」から「1〜4文字」に広げた。(1) 1〜4文字を ink で置く。(2) 文字は混ぜてもよく、同じ機器に入る製品どうしを見分けやすくするため、2〜4文字で名称の一部や役割を表してもよい。(3) 文字の大きさは画像の幅に対して、1文字は約1/2(従来どおり)、2文字は1段で約3/10、3文字と4文字は2段(上の段に2文字、下の段に残りを中央にそろえる)で約2/9とし、2段の段の中心の間は文字の大きさとほぼ同じにする。1文字は字面の中心を、2文字以上は文字の並び全体(2段のときは2段全体)の字面の中心を、五角形の中心に合わせる。文字は枠の線の内側に収め、収まらないときは大きさを下げる。小さい画像で読めなくなるとき(2文字以上を 16px に置くときなど)は1文字だけを置いてよく、どの1文字にするかは製品ごとに決めて変えない。9-2 の見本に、2文字(体動)と2段(セン/サー)の例を足した。1文字のアイコンはこの規定にも合うため、経過措置は設けない。
