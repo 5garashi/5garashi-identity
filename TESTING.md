@@ -3,7 +3,7 @@
   概要 / Description: Identityの文書と配布物の確認方法
   作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
   作成日 / Created: 2026-11-05
-  版 / Version: 4.34.0
+  版 / Version: 4.34.1
   ライセンス / License: CC BY-ND 4.0
   SPDX-License-Identifier: CC-BY-ND-4.0
 -->
@@ -16,6 +16,13 @@
 - 配布物：python tools/build_standalone.pyで単一ファイル版を生成し、追加文がWeb版・単一ファイル版の双方に含まれることを確認する。
 - 版：python tools/check_version.py、python tools/check_version.py --self-test、git diff --checkを実行する。変更していない文書の版は維持する。
 - 表示：公開後、日英の追加項と版番号を確認する。表示の目視・狭い幅など未実施の項目は明記する。
+
+## 4.34.1の確認記録
+
+- 原稿:templates/.gitattributes を足した(本リポジトリの .gitattributes と同じ決まり。ヘッダーに、製品のリポジトリへそのまま写すことを書いた)。12-3 の配布パッケージ構成に1行を足し、表紙の版と「本版の変更点」を改めた。規定の本文は変えていない。
+- 版・配布物:build_standalone.py、check_version.py、check_version.py --self-test、git diff --check を実行。Web版と単一ファイル版の両方に、12-3 の追加の行と版4.34.1があることを照合。単一ファイル版は4.34.0を消して4.34.1のみとした(12-7 (16))。
+- 別AIレビュー(訳):Copilot が回答(11件)。取り入れた指摘:「足した」の重なりを「載せた」「追加し」に(2・3)、「git がテキストと判定したファイル」(4)、品質確認規定の「リポジトリ」と英語の had … mixed in the stored files(5)、英語の repository のかかり方(6)、manually run scripts(7)、causing the diff to cover the entire file(8)。取り入れなかった指摘:「本版の変更点」に作業用のファイルの記載を足す案(1。粒度の差で、誤りではないため)。9〜11 は指摘なし。
+- 本書の表示の目視、320px幅、拡大、読み上げ、印刷、公開後の表示は未実施。CSS・操作は変更していない。
 
 ## 4.34.0の確認記録
 
