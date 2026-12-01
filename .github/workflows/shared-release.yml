@@ -1,0 +1,53 @@
+# File: .github/workflows/shared-release.yml
+# Description: Shared workflow called from product repositories when VERSION changes on main: tags the commit vX.Y.Z and creates a GitHub Release from CHANGELOG.md (Identity Art. 12-7 (11)(19), Quality Rules 14-1 (2)). The caller grants "contents: write". Keep this name and place; keep it backward compatible (12-7 (18)).
+# Author: 5garashi.com Design Office
+# Created: 2026-12-02
+# License: MIT
+# SPDX-License-Identifier: MIT
+name: Shared tag and release
+
+on:
+  workflow_call:
+    inputs:
+      dry-run:
+        description: Only check that the Release notes can be made; create no tag or Release (used by this repository's own tests)
+        type: boolean
+        default: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the tag and the Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRODUCT: ${{ github.event.repository.name }}
+          DRY_RUN: ${{ inputs.dry-run }}
+        run: |
+          set -eu
+          v=$(tr -d '[:space:]' < VERSION)
+          if git ls-remote --exit-code --tags origin "refs/tags/v$v" > /dev/null; then
+            echo "Tag v$v already exists; nothing to do."
+            exit 0
+          fi
+          # The notes are the CHANGELOG.md section for this version, without its heading.
+          # Headings may be "## 1.0.3 — date" or the older "## v1.0.3 — date".
+          # The pattern goes through the environment so awk keeps its backslashes.
+          PATTERN="^## v?$(printf '%s' "$v" | sed 's/\./\\./g')( |$)" awk '
+            BEGIN { pattern = ENVIRON["PATTERN"] }
+            $0 ~ pattern { found = 1; next }
+            found && /^## / { exit }
+            found { print }
+          ' CHANGELOG.md > notes.md
+          if [ ! -s notes.md ]; then
+            echo "::error file=CHANGELOG.md::No '## $v' section in CHANGELOG.md."
+            exit 1
+          fi
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run: would create v$v at $GITHUB_SHA with these notes:"
+            cat notes.md
+            exit 0
+          fi
+          gh release create "v$v" --target "$GITHUB_SHA" --title "$PRODUCT v$v" --notes-file notes.md
+          echo "Created v$v at $GITHUB_SHA."
