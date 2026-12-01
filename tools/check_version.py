@@ -1,10 +1,17 @@
 """
 ファイル名 / File: tools/check_version.py
-概要 / Description: 改版したファイルの版が VERSION と一致するか、本文の data-version がヘッダーの版と一致するかを確かめる。--stamp で書き込む(第12条 12-7 (6))。独自の版のファイルは照合から外す(12-7 (17))
+概要 / Description: 改版したファイルの版が VERSION と一致するか、本文の data-version がヘッダーの版と一致するかを確かめる。--stamp で書き込む(第12条 12-7 (6))。独自の版のファイルは照合から外す(12-7 (17))。製品に写さず、このリポジトリのものを製品のフォルダーで動かす(12-7 (19))
 作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
 作成日 / Created: 2026-10-12
 ライセンス / License: MIT
 SPDX-License-Identifier: MIT
+
+対象 / Target:
+    今いるフォルダーが入っている Git のリポジトリを確かめる(Git のリポジトリの外で動かしたときは、この道具が入っているリポジトリ)。
+    製品では、写さずに、製品のフォルダーで次のように動かす(12-7 (19))。
+    Checks the Git repository that contains the current folder (outside any Git repository: the one that holds this tool).
+    In a product, do not copy it; run it from the product folder (12-7 (19)):
+        python <5garashi_identity のフォルダー>/tools/check_version.py --all
 
 使い方 / Usage:
     python tools/check_version.py                 # origin/main から変えたファイルを確かめる / check files changed since origin/main
@@ -27,7 +34,21 @@ import re
 import subprocess
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+TOOL_ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def find_root(start=None) -> pathlib.Path:
+    """start(既定は今いるフォルダー)が入っている Git のリポジトリの一番上 / top of the Git repository that contains start"""
+    try:
+        r = subprocess.run(["git", "rev-parse", "--show-toplevel"], cwd=start or None,
+                           capture_output=True, text=True, encoding="utf-8")
+    except OSError:
+        return TOOL_ROOT
+    top = r.stdout.strip()
+    return pathlib.Path(top).resolve() if r.returncode == 0 and top else TOOL_ROOT
+
+
+ROOT = find_root()
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
 # ヘッダー(先頭の30行)にある版の行 / version line in the header (first 30 lines)
 HEADER_RE = re.compile(r"^(\s*(?:版 / Version|Version):\s*)(\d+\.\d+(?:\.\d+)?)(.*)$", re.M)
@@ -154,6 +175,17 @@ def self_test() -> int:
     for line, expected in MARK_SAMPLES:
         if header_info(line)[1] != expected:
             failures.append(f"mark {line!r}: expected {expected}")
+    # 対象のリポジトリ:製品のフォルダー(とその下のフォルダー)で動かすと、その製品を確かめる
+    # Target repository: run from a product folder (or below it), the product is checked
+    with tempfile.TemporaryDirectory() as d:
+        repo = pathlib.Path(d).resolve() / "product"
+        (repo / "sub").mkdir(parents=True)
+        if subprocess.run(["git", "init", "-q", str(repo)], capture_output=True).returncode != 0:
+            failures.append("root: git init failed")
+        else:
+            for start in (repo, repo / "sub"):
+                if find_root(start) != repo:
+                    failures.append(f"root {start.name}: got {find_root(start)}")
     for f in failures:
         print("  NG  " + f)
     print("self-test: " + ("OK" if not failures else f"{len(failures)} 件の失敗 / failures"))
@@ -184,6 +216,7 @@ def main(argv: list) -> int:
         if content_changed and "VERSION" not in names:
             print("注意:内容を変えたのに VERSION が変わっていません。誤字・体裁だけの直しでなければ版を上げてください(12-7 (2))。")
             print("Note: content changed but VERSION did not. Raise it unless these are typo or formatting fixes only (12-7 (2)).")
+    print(f"対象 / Target: {ROOT.name}")
     print(f"VERSION: {version}")
     for e in errors:
         print("  NG  " + e)

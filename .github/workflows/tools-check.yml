@@ -1,5 +1,5 @@
 # File: .github/workflows/tools-check.yml
-# Description: Runs the self-test of tools/check_version.py on pull requests (line endings, BOM, independent marks; Identity Art. 12-7 (6)(17))
+# Description: On pull requests, runs the self-test of tools/check_version.py and runs the shared workflows on this repository before products use them (Identity Art. 12-7 (6)(17)(19))
 # Author: 5garashi.com Design Office
 # Created: 2026-12-01
 # License: MIT
@@ -20,3 +20,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Self-test tools/check_version.py
         run: python3 tools/check_version.py --self-test
+  shared-version-check:
+    # This repository has no README.md, so the README line is not checked.
+    uses: ./.github/workflows/shared-version-check.yml
+    with:
+      check-readme: false
+  shared-release:
+    # Dry run: checks that the Release notes can be made, without creating a tag or Release.
+    uses: ./.github/workflows/shared-release.yml
+    with:
+      dry-run: true

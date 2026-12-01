@@ -1,0 +1,60 @@
+# File: .github/workflows/shared-version-check.yml
+# Description: Shared workflow called from product repositories on pull requests: checks that VERSION, CHANGELOG.md, and README.md agree and that no existing tag is reused (Identity Art. 12-7 (19), Quality Rules 14-1 (3)). Keep this name and place; keep it backward compatible (12-7 (18)).
+# Author: 5garashi.com Design Office
+# Created: 2026-12-02
+# License: MIT
+# SPDX-License-Identifier: MIT
+name: Shared version check
+
+on:
+  workflow_call:
+    inputs:
+      check-readme:
+        description: Check the "Version:" line in README.md (false only for a repository without README.md)
+        type: boolean
+        default: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check VERSION, CHANGELOG.md, and README.md
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          CHECK_README: ${{ inputs.check-readme }}
+        run: |
+          set -eu
+          v=$(tr -d '[:space:]' < VERSION)
+          echo "VERSION: $v"
+          if ! printf '%s' "$v" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'; then
+            echo "::error file=VERSION::VERSION must be three numbers such as 1.0.3 (got '$v')."
+            exit 1
+          fi
+          escaped=$(printf '%s' "$v" | sed 's/\./\\./g')
+          if ! grep -Eq "^## v?${escaped}( |$)" CHANGELOG.md; then
+            echo "::error file=CHANGELOG.md::Add a '## $v — YYYY-MM-DD' section to CHANGELOG.md."
+            exit 1
+          fi
+          if [ "$CHECK_README" = "true" ] && ! grep -Fq "Version: $v" README.md; then
+            echo "::error file=README.md::Update the 'Version' line in README.md to $v."
+            exit 1
+          fi
+          # A raised version must not reuse a tag that already exists.
+          if [ -n "${BASE_SHA:-}" ] && ! git diff --quiet "$BASE_SHA" HEAD -- VERSION && git rev-parse -q --verify "refs/tags/v$v" > /dev/null; then
+            echo "::error file=VERSION::Tag v$v already exists. Raise VERSION to a new number."
+            exit 1
+          fi
+          echo "VERSION, CHANGELOG.md, and README.md agree on $v."
+      - name: Old copy of tools/check_version.py
+        run: |
+          # Products no longer keep a copy (Identity 12-7 (19)). Until the copy is removed, it keeps working.
+          if [ ! -f tools/check_version.py ] || [ "$GITHUB_REPOSITORY" = "5garashi/5garashi-identity" ]; then
+            exit 0
+          fi
+          echo "::notice file=tools/check_version.py::A copy is no longer needed. At the next revision, remove it and run check_version.py from 5garashi/5garashi-identity (Identity 12-7 (19))."
+          if grep -q -- '--self-test' tools/check_version.py; then
+            python3 tools/check_version.py --self-test
+          fi
