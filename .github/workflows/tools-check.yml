@@ -1,0 +1,22 @@
+# File: .github/workflows/tools-check.yml
+# Description: Runs the self-test of tools/check_version.py on pull requests (line endings, BOM, independent marks; Identity Art. 12-7 (6)(17))
+# Author: 5garashi.com Design Office
+# Created: 2026-12-01
+# License: MIT
+# SPDX-License-Identifier: MIT
+name: Tools check
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  self-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Self-test tools/check_version.py
+        run: python3 tools/check_version.py --self-test
