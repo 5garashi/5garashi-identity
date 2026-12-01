@@ -3,6 +3,15 @@
 アイデンティティ運用仕様の改版履歴。第8条 8-5 に従い、版番号・更新日・変更内容で管理する。新しい版を上に書く。
 Revision history of the Identity Operating Rules, managed by version, date, and changes (Art. 8-5). Newest first.
 
+## 4.34.1 — 2026-12-01
+
+- templates/ に .gitattributes のひな形を追加し、12-3 の配布パッケージ構成にも載せた。git がテキストと判定したファイルは、保存も作業用のファイルも LF、Windows で動かすスクリプト(.bat・.cmd・.ps1)は CRLF、画像・音・PDF・フォントなどはバイナリとする。製品のリポジトリの一番上に、そのまま写して使う。
+  Added a .gitattributes template to templates/ and listed it in the 12-3 distribution package. Text (as detected by git) is LF both in the repository and in the working tree, Windows scripts (.bat, .cmd, .ps1) are CRLF, and images, audio, PDF, fonts and similar files are binary. Copy it unchanged to the top of a product repository.
+- 経緯:check_version.py の --stamp や、手で使うスクリプト・エディターが改行を変え、差分がファイル全体に広がることがあった(品質確認規定のリポジトリでは、保存されたファイルに CRLF と LF が混在していた)。2026-12-01 に、本リポジトリ・品質確認規定・officeProfile に .gitattributes を置いて改行をそろえ、ユーザーが、新しいリポジトリも最初から使えるようにひな形を置くと決めた。
+  Background: check_version.py --stamp, manually run scripts and editors sometimes changed line endings, causing the diff to cover the entire file (the Quality Rules repository had CRLF and LF mixed in the stored files). On 2026-12-01 a .gitattributes file was added to this repository, the Quality Rules repository and the officeProfile repository to unify line endings, and the user decided to provide a template so that new repositories use it from the start.
+- 単一ファイル版を 4.34.1 として生成し、4.34.0 の単一ファイル版を削除した(12-7 (16))。
+  Generated the 4.34.1 single-file edition and removed the 4.34.0 single-file edition (12-7 (16)).
+
 ## 4.34.0 — 2026-12-01
 
 - 12-7 に (17)「独自の版のファイル」を足し、(1) に「(17) のファイルを除く」を足した。(1)〜(4) の例外として、①そのファイル1つだけでフォルダーの外へ配布・提出し、②そのファイルだけで改版し、③所有者が独自の版にすると決めたファイルは、VERSION と連動させず、独自の版で管理してよい。(a) 9-3 のヘッダーの版の行に、番号の後に半角の空白1つを置いて印「(独自の版 / Independent)」(英語だけのファイルでは「(Independent)」)を書く。本文やフッターの版には印は要らない。(b) 番号は3つの数字で、上げ方は (2) による。(3)(4) は当てはめず、(5) はそのファイルの版に読み替える。(c) tools/check_version.py は、印のあるファイルを VERSION と照合せず、--stamp でも書き込まない。data-version はそのファイルの版と照合する(品質確認規定 14-1 (1))。(d) そのファイルの版を上げたときは、フォルダーの VERSION も上げ、CHANGELOG の節に「料金表 2.1.3」のように書き添える。(e) 独自の版に移すときは印を付けて番号を引き継ぎ、戻すときは印を外して次の改版で VERSION の値を書く(番号が下がってよい)。どちらも CHANGELOG に書く。(f) 例外の一覧は VERSION にも別のファイルにも書かず、各ファイルの印だけで示す。
