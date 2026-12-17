@@ -3,6 +3,11 @@
 アイデンティティ運用仕様の改版履歴。第8条 8-5 に従い、版番号・更新日・変更内容で管理する。新しい版を上に書く。
 Revision history of the Identity Operating Rules, managed by version, date, and changes (Art. 8-5). Newest first.
 
+## 4.36.0 — 2026-12-18
+
+- 3-8 に、公式の文字のスタイルを保った枠なし、名称のみ、和文または英文を右に並べる横一列の形を追加した。
+  Section 3-8 adds frameless, name-only and single-line layouts with either the Japanese or the English descriptor that preserve the official lettering style.
+
 ## 4.35.0 — 2026-12-02
 
 - 12-7 に (18)「後方互換」を足した。ソフトウェアと道具は、改版しても、基本的に後方互換を保つ。前の版で作った使う人のデータ・設定・ファイルと、前の版の使い方(コマンドと引数、ほかの製品からの呼び出し方、終了コードを含む機械が読む出力の形)は、新しい版でもそのまま使えるようにする。人が読む表示の文言は対象外。保てないときは、(2) に従って1つ目の数字を上げ、CHANGELOG の節に、使えなくなるものと移り方を書き、移る間はできるだけ前の使い方も受け付けて警告で知らせる。1つ目の数字を上げるときも、使う人のデータは失わせない(7-9)。
