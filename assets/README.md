@@ -3,7 +3,7 @@
   概要 / Description: 公式アセット(シンボルマーク・ロゴタイプ・音源)の一覧と使い方 / Official assets and how to use them
   作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
   作成日 / Created: 2026-07-11
-  版 / Version: 4.37.0
+  版 / Version: 4.37.1
   ライセンス / License: CC BY-ND 4.0
   SPDX-License-Identifier: CC-BY-ND-4.0
 -->
@@ -52,8 +52,8 @@ The following are working files from producing the English logotype, not officia
 
 ## 注意 / Notes
 - 第三者への提供には **_outlined 版** を用いる(第2条)。
-- アウトライン版の書体は Noto Sans CJK JP Bold、「5」は DejaVu Serif Bold Italic による近似。Georgia/ヒラギノでの厳密な字形が必要な場合は、当該フォント環境で編集用原本から再アウトライン化する。
-- ロゴタイプの2行目(「設計事務所」「Design Office」)は、4.37.0 で 1.5 倍に作り直した。Noto Sans JP(可変フォント)の太さ 800 から、書体の詰め(kern)を入れてアウトライン化した。日本語は 45px・字間 13.5、英語は 40px・字間 0(1行目と同じ)。
+- アウトライン版の書体は、「5」が Georgia Bold Italic(74px)、そのほかの文字が Noto Sans JP の太さ 800(書体の詰め(kern)を含む)。1行目「garashi.com」は 66px・字間 0、2行目は日本語「設計事務所」が 45px・字間 13.5、英語「Design Office」が 40px・字間 0(1行目と同じ)。2行目は 4.37.0 で 1.5 倍に作り直した。
+- 編集用原本は書体の指定にヒラギノ角ゴを先に挙げているため、ヒラギノのある環境では字形がアウトライン版と少し違って表示される。配布・使用にはアウトライン版を正とする。
 - 色・使用方法は Design Office Identity 第2条・第3条・3-6・3-7・第7条に従う。
 - `*_reversed*` 版(灰色抜き)は地が透明で、夜の配色の地(#1A2212・#222C1A・#2B3A20)の上だけで使う。
 

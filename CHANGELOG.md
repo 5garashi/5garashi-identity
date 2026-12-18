@@ -3,6 +3,13 @@
 アイデンティティ運用仕様の改版履歴。第8条 8-5 に従い、版番号・更新日・変更内容で管理する。新しい版を上に書く。
 Revision history of the Identity Operating Rules, managed by version, date, and changes (Art. 8-5). Newest first.
 
+## 4.37.1 — 2026-12-19
+
+- assets/README.md のアウトライン版の書体の記述を直した。これまで「Noto Sans CJK JP Bold、「5」は DejaVu Serif Bold Italic による近似」としていたが、公式アウトラインを各書体で図形にして寸法を比べると、「5」は Georgia Bold Italic(74px)と、そのほかの文字は Noto Sans JP の太さ 800(詰め(kern)あり)と一致した。1行目・2行目の大きさと字間も書き添えた。アセットそのものは変えていない。
+  Corrected the description of the typefaces of the outlined versions in assets/README.md. It said "Noto Sans CJK JP Bold, with the '5' approximated in DejaVu Serif Bold Italic"; comparing the dimensions of the official outlines with glyphs rendered as outlines in each typeface showed that the "5" matches Georgia Bold Italic (74px) and all other characters match Noto Sans JP weight 800 with kerning. The sizes and letter spacing of lines one and two were added. The assets themselves are unchanged.
+- 単一ファイル版を 4.37.1 として生成し、4.37.0 の単一ファイル版を削除した(12-7 (16))。
+  Generated the 4.37.1 single-file edition and removed the 4.37.0 single-file edition (12-7 (16)).
+
 ## 4.37.0 — 2026-12-19
 
 - ロゴタイプの基本形(3-1)の2行目を1.5倍に大きくした。2行目は1行目と同じ太ゴシック・同じ太さ(Noto Sans JP の太さ 800)とした。英語版の「Design Office」は、太さを 700 から 800 にし、字間を1行目と同じにした(字間を空けず、書体の詰めだけ)。日本語版の「設計事務所」は、字間を空けたまま1.5倍にした。二重枠の大きさ(555×215)と2行目の左右の位置は変えず、1行目を約9px上げた。
