@@ -3,7 +3,7 @@
   概要 / Description: Identityの文書と配布物の確認方法
   作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
   作成日 / Created: 2026-11-05
-  版 / Version: 4.37.0
+  版 / Version: 4.37.1
   ライセンス / License: CC BY-ND 4.0
   SPDX-License-Identifier: CC-BY-ND-4.0
 -->
@@ -17,6 +17,12 @@
 - 版：python tools/check_version.py、python tools/check_version.py --self-test、git diff --checkを実行する。変更していない文書の版は維持する。
 - 共有の道具とワークフロー(12-7 (19)):tools/check_version.py か .github/workflows/shared-*.yml を変えたときは、プルリクエストで tools-check.yml(自己試験と、共有のワークフローを本リポジトリで動かす試験)が通ることを確かめる。12-7 (18)(19) (d) の互換の対象(コマンドと引数・出力の形、ワークフローのファイル名・入力・権限・ジョブの名前)を変えていないことを差分で確かめる。
 - 表示：公開後、日英の追加項と版番号を確認する。表示の目視・狭い幅など未実施の項目は明記する。
+
+## 4.37.1の確認記録
+
+- 公式アウトラインの「5」を Georgia の Bold Italic・Italic・Bold(74px)で図形にして比べ、Bold Italic が 46.65×52.25 で一致した(Italic 41.19×51.96、Bold 39.20×52.25)。そのほかの文字は 4.37.0 の確認記録のとおり Noto Sans JP の太さ 800 と一致。assets/README.md の記述をこれに合わせた。
+- 版検査、自己試験、単一ファイル版と Web 版の照合、差分検査を実施。
+- 訳:本版の変更点と CHANGELOG を別の AI(Muse)に見てもらい、断定の強さ(actually used)、比べた手順、引用符の入れ子の指摘を反映した。「詰め」を letter spacing とする案は、ここでの詰めが書体の kern を指すため採らず、原文を「詰め(kern)」にした。line one / line two は 3-1 の用語に合わせて変えなかった。
 
 ## 4.37.0の確認記録
 
