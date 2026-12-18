@@ -3,6 +3,17 @@
 アイデンティティ運用仕様の改版履歴。第8条 8-5 に従い、版番号・更新日・変更内容で管理する。新しい版を上に書く。
 Revision history of the Identity Operating Rules, managed by version, date, and changes (Art. 8-5). Newest first.
 
+## 4.37.0 — 2026-12-19
+
+- ロゴタイプの基本形(3-1)の2行目を1.5倍に大きくした。2行目は1行目と同じ太ゴシック・同じ太さ(Noto Sans JP の太さ 800)とした。英語版の「Design Office」は、太さを 700 から 800 にし、字間を1行目と同じにした(字間を空けず、書体の詰めだけ)。日本語版の「設計事務所」は、字間を空けたまま1.5倍にした。二重枠の大きさ(555×215)と2行目の左右の位置は変えず、1行目を約9px上げた。
+  In the primary logotype (3-1), line two is now 1.5 times as large and uses the same bold sans-serif typeface and weight as line one (Noto Sans JP weight 800). The English "Design Office" changes from weight 700 to 800 and now uses the same letter spacing as line one (no additional letter spacing; only the typeface's built-in kerning). The Japanese "設計事務所" was enlarged to 1.5 times its former size while keeping its wider letter spacing. The double frame (555×215) and the horizontal position of line two are unchanged; line one was moved up by about 9 px.
+- 公式アセットを同じファイル名のまま作り直した:ロゴタイプの日英のカラー・白黒・ダークモード用反転の編集用原本とアウトライン版(12個)、ロックアップ(5garashi_lockup.svg)、SNS共有用プレビュー画像(og_image.png)。本文の見本(第3条など)も新しい形にした。作業用データ(5garashi_logotype_bw_outlined_no_box.svg と PNG 2つ)は公式アセットではないため変えていない。
+  The official assets were rebuilt under the same file names: the Japanese and English logotypes in color, monochrome and reversed versions for dark mode, in both editing master and outlined versions (12 files in total), the lockup (5garashi_lockup.svg) and the social preview image (og_image.png). The specimens in this document (Art. 3 and elsewhere) were also updated to the new form. Working files (5garashi_logotype_bw_outlined_no_box.svg and two PNGs) are not official assets and were left unchanged.
+- 経緯:2026-12-19、ユーザーが試作を見比べて、基本形を替えること、英語版は1行目と同じ太さと字間、日本語版は字間を空けたままにすることを決めた。
+  Background: on 2026-12-19 the user compared drafts and decided to replace the primary logotype, to set the English line two in the same weight and letter spacing as line one, and to keep the wider letter spacing of the Japanese line two.
+- 単一ファイル版を 4.37.0 として生成し、4.36.0 の単一ファイル版を削除した(12-7 (16))。
+  Generated the 4.37.0 single-file edition and removed the 4.36.0 single-file edition (12-7 (16)).
+
 ## 4.36.0 — 2026-12-18
 
 - 3-8 に、公式の文字のスタイルを保った枠なし、名称のみ、和文または英文を右に並べる横一列の形を追加した。
