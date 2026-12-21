@@ -3,6 +3,17 @@
 アイデンティティ運用仕様の改版履歴。第8条 8-5 に従い、版番号・更新日・変更内容で管理する。新しい版を上に書く。
 Revision history of the Identity Operating Rules, managed by version, date, and changes (Art. 8-5). Newest first.
 
+## 4.38.0 — 2026-12-22
+
+- 3-9「ステンシル版(立体への抜き文字)」を足した。公式の輪郭に橋を入れ、輪の内側が抜け落ちず、3Dプリンターで積み上げる側面に抜いても壁が宙に浮かないようにしたロゴタイプ(名称のみ・英語2行)である。使う所、形、原本、色、大きさ(0.4 mm のノズルで原本をそのまま使うときは、名称の幅 100 mm 以上)と、同じ作りの英数字「ステンシル文字」の切り方を定めた。第10条のロゴタイプの背景の例外に 3-9 を足した。
+  Added 3-9 "Stencil version (through-cut lettering on products)": logotypes (name only, and two lines in English) with bridges added to the official outlines so that the insides of loops do not fall out and no part of the wall is left floating in mid-air when cut into a side face built up by a 3D printer. It sets where to use them, their forms, masters, color and size (name at least 100 mm wide when the master is used by simple scaling with a 0.4 mm nozzle), and how to cut matching letters and numerals ("stencil lettering"). The exceptions to the logotype background rule in Art. 10 now include 3-9.
+- 公式アセットを3つ足した:5garashi_logotype_name_stencil_outlined.svg、5garashi_logotype_en_stencil_outlined.svg、5garashi_stencil_alphabet.svg。単一ファイル版にも内蔵する。
+  Added three official assets: 5garashi_logotype_name_stencil_outlined.svg, 5garashi_logotype_en_stencil_outlined.svg and 5garashi_stencil_alphabet.svg. They are also embedded in the single-file edition.
+- 経緯:2026-12-22、ユーザーが橋の形(縦・Y・X・スラッシュ・画の流れに沿うもの)を見比べて、直線の画を優先する切り方に決めた。
+  Background: on 2026-12-22 the user compared several bridge designs (vertical, Y, X, slash, and following the flow of the strokes) and chose cuts that give priority to straight strokes.
+- 単一ファイル版を 4.38.0 として生成し、4.37.1 の単一ファイル版を削除した(12-7 (16))。
+  Generated the 4.38.0 single-file edition and removed the 4.37.1 single-file edition (12-7 (16)).
+
 ## 4.37.1 — 2026-12-19
 
 - assets/README.md のアウトライン版の書体の記述を直した。これまで「Noto Sans CJK JP Bold、「5」は DejaVu Serif Bold Italic による近似」としていたが、公式アウトラインを各書体で図形にして寸法を比べると、「5」は Georgia Bold Italic(74px)と、そのほかの文字は Noto Sans JP の太さ 800(詰め(kern)あり)と一致した。1行目・2行目の大きさと字間も書き添えた。アセットそのものは変えていない。
