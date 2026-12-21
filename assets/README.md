@@ -3,7 +3,7 @@
   概要 / Description: 公式アセット(シンボルマーク・ロゴタイプ・音源)の一覧と使い方 / Official assets and how to use them
   作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
   作成日 / Created: 2026-07-11
-  版 / Version: 4.37.1
+  版 / Version: 4.38.0
   ライセンス / License: CC BY-ND 4.0
   SPDX-License-Identifier: CC-BY-ND-4.0
 -->
@@ -34,6 +34,9 @@ Design Office Identity 第12条 12-3 に対応する配布パッケージ。版�
 | 5garashi_logotype_reversed_outlined.svg | ロゴタイプ 日本語 ダークモード用反転・灰色抜き(アウトライン化) |
 | 5garashi_logotype_en_reversed.svg | ロゴタイプ 英語 ダークモード用反転・灰色抜き(編集用) |
 | 5garashi_logotype_en_reversed_outlined.svg | ロゴタイプ 英語 ダークモード用反転・灰色抜き(アウトライン化) |
+| 5garashi_logotype_name_stencil_outlined.svg | ロゴタイプ ステンシル版・名称のみ(立体への抜き文字用。幅 100 mm、規定3-9) |
+| 5garashi_logotype_en_stencil_outlined.svg | ロゴタイプ ステンシル版・英語2行(立体への抜き文字用。幅 100 mm、規定3-9) |
+| 5garashi_stencil_alphabet.svg | ステンシル文字の見本(A〜Z・a〜z・0〜9、規定3-9) |
 | 5garashi_theme.wav | 五辛子のテーマ 制作・保存原本(CC BY 4.0) |
 | 5garashi_theme.mp3 | 五辛子のテーマ 配信用(約 −15 LUFS、CC BY 4.0) |
 | 5garashi_theme.mid | 五辛子のテーマ 編集用楽譜データ(MIDI、CC BY 4.0) |
@@ -55,6 +58,7 @@ The following are working files from producing the English logotype, not officia
 - アウトライン版の書体は、「5」が Georgia Bold Italic(74px)、そのほかの文字が Noto Sans JP の太さ 800(書体の詰め(kern)を含む)。1行目「garashi.com」は 66px・字間 0、2行目は日本語「設計事務所」が 45px・字間 13.5、英語「Design Office」が 40px・字間 0(1行目と同じ)。2行目は 4.37.0 で 1.5 倍に作り直した。
 - 編集用原本は書体の指定にヒラギノ角ゴを先に挙げているため、ヒラギノのある環境では字形がアウトライン版と少し違って表示される。配布・使用にはアウトライン版を正とする。
 - 色・使用方法は Design Office Identity 第2条・第3条・3-6・3-7・第7条に従う。
+- ステンシル版は、立体の製品への抜き文字(と、輪の内側が折れやすい深い彫り)に使う。画面と印刷物には使わない(3-9)。
 - `*_reversed*` 版(灰色抜き)は地が透明で、夜の配色の地(#1A2212・#222C1A・#2B3A20)の上だけで使う。
 
 ## ライセンス / License
@@ -65,4 +69,4 @@ Copyright © 2026 5garashi.com設計事務所 / 5garashi.com Design Office
 ---
 
 **作成者 / Author**: 5garashi.com設計事務所 / 5garashi.com Design Office
-**最終更新 / Last updated**: 2026-10-14 JST
+**最終更新 / Last updated**: 2026-12-22 JST
