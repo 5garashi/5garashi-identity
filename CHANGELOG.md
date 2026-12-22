@@ -3,6 +3,21 @@
 アイデンティティ運用仕様の改版履歴。第8条 8-5 に従い、版番号・更新日・変更内容で管理する。新しい版を上に書く。
 Revision history of the Identity Operating Rules, managed by version, date, and changes (Art. 8-5). Newest first.
 
+## 4.39.0 — 2026-12-22
+
+- 3-9 のステンシル版を2種類にした。立てた側面に抜く「縦型」(4.38.0 までの形)と、造形台に平らに置く面(底面や上面)に抜く「横型」である。横型は、輪のない文字には橋を入れず、輪のある文字には輪ごとに輪の縁を2か所で切る直線の橋だけを入れる。縦型のために丸い画の上を平らにした所と、画を切り欠いた所は、公式の輪郭に戻した。横型は、立てた側面には使わない。
+  The stencil version in 3-9 now comes in two types: "upright", for cutting into side faces (the form used up to 4.38.0), and "flat", for faces that lie flat on the build plate (such as the bottom or top face). In the flat type, characters without loops take no bridge, and characters with loops have only straight bridges, which cut the rim of each loop in two places. Where the upright type flattens the tops of round strokes or cuts notches into strokes, the flat type returns to the official outlines. The flat type is not used on side faces.
+- 刻印(面を貫通しない彫り)には、3-8 の公式アウトラインか横型を使い、縦型は使わないことにした(3-8・3-9 (1))。これまでの「深い彫りに限ってステンシル版を使ってよい」は廃止し、この決まりに替えた。
+  Engraving that does not go through the face now uses either the official outlines of 3-8 or the flat type, and not the upright type (3-8, 3-9 (1)). The earlier rule allowing the stencil version only for deep engraving is superseded by this rule.
+- 縦型のステンシル文字を直した:b・d・p・q の縦の画を、欠けのない長方形にした。6 の橋を、左の画の内側の曲線に沿わせた。縦型の見本(5garashi_stencil_alphabet.svg)を作り直した。縦型のロゴタイプには b・d・p・q・6 がないため、形は変わらない。
+  Corrected the upright stencil lettering: the vertical strokes of b, d, p and q are now whole rectangles, and the bridge of the 6 follows the inner curve of its left-hand stroke. The upright specimen (5garashi_stencil_alphabet.svg) was rebuilt. The upright logotypes contain none of b, d, p, q or 6, so their shapes are unchanged.
+- 公式アセットを3つ足した:5garashi_logotype_name_stencil_flat_outlined.svg、5garashi_logotype_en_stencil_flat_outlined.svg、5garashi_stencil_alphabet_flat.svg。単一ファイル版にも内蔵する。
+  Added three official assets: 5garashi_logotype_name_stencil_flat_outlined.svg, 5garashi_logotype_en_stencil_flat_outlined.svg and 5garashi_stencil_alphabet_flat.svg. They are also embedded in the single-file edition.
+- 経緯:2026-12-22、ユーザーが縦型の試し刷りと字形を見て、b・d・p・q と 6 の形、縦型と横型の2種類、横型を刻印にも使うことを決めた。
+  Background: on 2026-12-22 the user reviewed the upright type's test print and letterforms, and decided on the shapes of b, d, p, q and 6, on having upright and flat types, and on allowing the flat type for engraving.
+- 単一ファイル版を 4.39.0 として生成し、4.38.0 の単一ファイル版を削除した(12-7 (16))。
+  Generated the 4.39.0 single-file edition and removed the 4.38.0 single-file edition (12-7 (16)).
+
 ## 4.38.0 — 2026-12-22
 
 - 3-9「ステンシル版(立体への抜き文字)」を足した。公式の輪郭に橋を入れ、輪の内側が抜け落ちず、3Dプリンターで積み上げる側面に抜いても壁が宙に浮かないようにしたロゴタイプ(名称のみ・英語2行)である。使う所、形、原本、色、大きさ(0.4 mm のノズルで原本をそのまま使うときは、名称の幅 100 mm 以上)と、同じ作りの英数字「ステンシル文字」の切り方を定めた。第10条のロゴタイプの背景の例外に 3-9 を足した。

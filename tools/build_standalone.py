@@ -24,6 +24,9 @@ EMBED = [
     ("assets/5garashi_logotype_name_stencil_outlined.svg", "image/svg+xml"),
     ("assets/5garashi_logotype_en_stencil_outlined.svg", "image/svg+xml"),
     ("assets/5garashi_stencil_alphabet.svg", "image/svg+xml"),
+    ("assets/5garashi_logotype_name_stencil_flat_outlined.svg", "image/svg+xml"),
+    ("assets/5garashi_logotype_en_stencil_flat_outlined.svg", "image/svg+xml"),
+    ("assets/5garashi_stencil_alphabet_flat.svg", "image/svg+xml"),
     ("assets/5garashi_theme.mp3", "audio/mpeg"),
     ("assets/5garashi_light_steps.mp3", "audio/mpeg"),
 ]
