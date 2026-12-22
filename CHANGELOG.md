@@ -5,10 +5,10 @@ Revision history of the Identity Operating Rules, managed by version, date, and 
 
 ## 4.39.0 — 2026-12-22
 
-- 3-9 のステンシル版を2種類にした。立てた側面に抜く「縦型」(4.38.0 までの形)と、造形台に平らに置く面(底面や上面)に抜く「横型」である。横型は、輪のない文字を切らず、輪のある文字には輪の内側を2か所で支える直線の橋だけを入れ、頭を平らにすることや切り欠きをやめて、公式の輪郭に戻した。横型は、立てた側面には使わない。
-  The stencil version in 3-9 now comes in two types: "upright", for cutting into side faces (the form used up to 4.38.0), and "flat", for faces that lie flat on the build plate (such as the bottom or top face). The flat type does not cut characters without loops, gives characters with loops only straight bridges that hold the inside of each loop in two places, and returns to the official outlines without the flattened tops and notches. The flat type is not used on side faces.
-- 刻印(面を貫通しない彫り)に、3-8 の公式アウトラインのほか、横型を使ってよいことにした(3-8・3-9 (1))。これまでの「深い彫りに限ってステンシル版を使ってよい」は、これに含めた。
-  Engraving that does not go through the face may now use the flat type as well as the official outlines of 3-8 (3-8, 3-9 (1)). The earlier rule allowing the stencil version only for deep engraving is now covered by this.
+- 3-9 のステンシル版を2種類にした。立てた側面に抜く「縦型」(4.38.0 までの形)と、造形台に平らに置く面(底面や上面)に抜く「横型」である。横型は、輪のない文字には橋を入れず、輪のある文字には輪ごとに輪の縁を2か所で切る直線の橋だけを入れる。縦型のために丸い画の上を平らにした所と、画を切り欠いた所は、公式の輪郭に戻した。横型は、立てた側面には使わない。
+  The stencil version in 3-9 now comes in two types: "upright", for cutting into side faces (the form used up to 4.38.0), and "flat", for faces that lie flat on the build plate (such as the bottom or top face). In the flat type, characters without loops take no bridge, and characters with loops have only straight bridges, which cut the rim of each loop in two places. Where the upright type flattens the tops of round strokes or cuts notches into strokes, the flat type returns to the official outlines. The flat type is not used on side faces.
+- 刻印(面を貫通しない彫り)には、3-8 の公式アウトラインか横型を使い、縦型は使わないことにした(3-8・3-9 (1))。これまでの「深い彫りに限ってステンシル版を使ってよい」は廃止し、この決まりに替えた。
+  Engraving that does not go through the face now uses either the official outlines of 3-8 or the flat type, and not the upright type (3-8, 3-9 (1)). The earlier rule allowing the stencil version only for deep engraving is superseded by this rule.
 - 縦型のステンシル文字を直した:b・d・p・q の縦の画を、欠けのない長方形にした。6 の橋を、左の画の内側の曲線に沿わせた。縦型の見本(5garashi_stencil_alphabet.svg)を作り直した。縦型のロゴタイプには b・d・p・q・6 がないため、形は変わらない。
   Corrected the upright stencil lettering: the vertical strokes of b, d, p and q are now whole rectangles, and the bridge of the 6 follows the inner curve of its left-hand stroke. The upright specimen (5garashi_stencil_alphabet.svg) was rebuilt. The upright logotypes contain none of b, d, p, q or 6, so their shapes are unchanged.
 - 公式アセットを3つ足した:5garashi_logotype_name_stencil_flat_outlined.svg、5garashi_logotype_en_stencil_flat_outlined.svg、5garashi_stencil_alphabet_flat.svg。単一ファイル版にも内蔵する。
