@@ -3,7 +3,7 @@
   概要 / Description: 公式アセット(シンボルマーク・ロゴタイプ・音源)の一覧と使い方 / Official assets and how to use them
   作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
   作成日 / Created: 2026-07-11
-  版 / Version: 4.39.0
+  版 / Version: 4.40.0
   ライセンス / License: CC BY-ND 4.0
   SPDX-License-Identifier: CC-BY-ND-4.0
 -->
@@ -40,6 +40,10 @@ Design Office Identity 第12条 12-3 に対応する配布パッケージ。版�
 | 5garashi_logotype_name_stencil_flat_outlined.svg | ロゴタイプ ステンシル版・横型・名称のみ(平らに置く面への抜き文字と刻印用。幅 100 mm、規定3-9) |
 | 5garashi_logotype_en_stencil_flat_outlined.svg | ロゴタイプ ステンシル版・横型・英語2行(平らに置く面への抜き文字と刻印用。幅 100 mm、規定3-9) |
 | 5garashi_stencil_alphabet_flat.svg | ステンシル文字の見本・横型(A〜Z・a〜z・0〜9、規定3-9) |
+| 5garashi_logotype_ja_stencil_outlined.svg | ロゴタイプ ステンシル版・縦型・日本語2行(立てた側面への抜き文字用。幅 230 mm、これより小さくしない。規定3-9) |
+| 5garashi_logotype_ja_stencil_flat_outlined.svg | ロゴタイプ ステンシル版・横型・日本語2行(平らに置く面への抜き文字と刻印用。幅 230 mm、これより小さくしない。規定3-9) |
+| 5garashi_stencil_katakana.svg | ステンシル文字の見本・縦型・カタカナ(ァ〜ヶ・ー、大文字の高さ 12 mm 相当、規定3-9) |
+| 5garashi_stencil_katakana_flat.svg | ステンシル文字の見本・横型・カタカナ(ァ〜ヶ・ー、大文字の高さ 12 mm 相当、規定3-9) |
 | 5garashi_theme.wav | 五辛子のテーマ 制作・保存原本(CC BY 4.0) |
 | 5garashi_theme.mp3 | 五辛子のテーマ 配信用(約 −15 LUFS、CC BY 4.0) |
 | 5garashi_theme.mid | 五辛子のテーマ 編集用楽譜データ(MIDI、CC BY 4.0) |
@@ -72,4 +76,4 @@ Copyright © 2026 5garashi.com設計事務所 / 5garashi.com Design Office
 ---
 
 **作成者 / Author**: 5garashi.com設計事務所 / 5garashi.com Design Office
-**最終更新 / Last updated**: 2026-12-22 JST
+**最終更新 / Last updated**: 2026-12-28 JST
