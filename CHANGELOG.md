@@ -3,6 +3,19 @@
 アイデンティティ運用仕様の改版履歴。第8条 8-5 に従い、版番号・更新日・変更内容で管理する。新しい版を上に書く。
 Revision history of the Identity Operating Rules, managed by version, date, and changes (Art. 8-5). Newest first.
 
+## 4.40.0 — 2026-12-28
+
+- 3-9 に、日本語の2行(「5garashi.com」の下に「設計事務所」)のステンシル版を、縦型と横型の両方で足した。4.39.0 までの「『設計事務所』のステンシル版は設けず、作らない」は廃止した。「設計事務所」は、公式の輪郭に橋を入れるだけでは画の間が狭すぎるため、ステンシル用に描き直した形とする。縦型は、横型の形から、ほぼ水平な画の上の縁を水平にそろえることと、片側だけで支えられる横画の端の横に橋を足すことだけを変えた。「5garashi.com」の幅 230 mm 以上で使い、これより小さくは作り直さない(3-9 (2)(3)(5))。
+  3-9 now includes a stencil version of the Japanese two-line form ("設計事務所" below "5garashi.com"), in both the upright and flat types. The rule in force through 4.39.0, that no stencil version of "設計事務所" is provided or made, is withdrawn. "設計事務所" is redrawn for the stencil, because the gaps between its strokes are too narrow for bridges to be added to the official outlines alone. The upright type differs from the flat type in only two ways: the upper edges of nearly horizontal strokes are made horizontal, and a bridge is added beside the end of each horizontal stroke that would otherwise be supported on one side only. The form is used with "5garashi.com" at least 230 mm wide, and is not rebuilt smaller (3-9 (2), (3), (5)).
+- ステンシル文字にカタカナ(ァ〜ヶ と ー の87字)を足した。大きさは英数字の大文字の高さに換算して 12 mm 以上。横型は閉じた形のある字にだけ橋を入れる(ロ・ヰ は右の縦の画の左の縁、半濁点の丸は下の1か所)。縦型は画の流れに沿って橋を入れる。漢字は、日本語の2行の「設計事務所」のほかには使わない(3-9 (6)(e))。
+  Katakana (the 87 characters ァ to ヶ, and ー) were added to the stencil lettering, at least 12 mm measured as the equivalent capital height of the letters and numerals. In the flat type, bridges are added only to characters with closed shapes: for ロ and ヰ, at the left-hand edge of the right-hand vertical stroke; for the handakuten ring, in one place, at its bottom. In the upright type, bridges follow the flow of the strokes. Kanji other than "設計事務所" in the Japanese two-line form may not be used (3-9 (6)(e)).
+- 公式アセットを4つ足した:5garashi_logotype_ja_stencil_outlined.svg、5garashi_logotype_ja_stencil_flat_outlined.svg(幅 230 mm)、5garashi_stencil_katakana.svg、5garashi_stencil_katakana_flat.svg。単一ファイル版にも内蔵する。
+  Added four official assets: 5garashi_logotype_ja_stencil_outlined.svg and 5garashi_logotype_ja_stencil_flat_outlined.svg (230 mm wide), 5garashi_stencil_katakana.svg and 5garashi_stencil_katakana_flat.svg. They are also embedded in the single-file edition.
+- 経緯:2026-12-28、ユーザーがカタカナの橋の入れ方を字ごとに見て決め、「設計事務所」の5字のステンシルの形を自ら描いて示した。最小の幅 230 mm は、その形で画の間と橋が 0.8 mm に届く幅(字ごとに 169〜217 mm)に余裕を足した値である。
+  Background: on 2026-12-28 the user reviewed and decided how bridges go into each katakana character, and drew the stencil forms of the five characters of "設計事務所" themselves. The minimum width of 230 mm is the width at which the gaps between strokes and the bridges of those forms reach 0.8 mm (169 to 217 mm, depending on the character), plus a margin.
+- 単一ファイル版を 4.40.0 として生成し、4.39.0 の単一ファイル版を削除した(12-7 (16))。
+  Generated the 4.40.0 single-file edition and removed the 4.39.0 single-file edition (12-7 (16)).
+
 ## 4.39.0 — 2026-12-22
 
 - 3-9 のステンシル版を2種類にした。立てた側面に抜く「縦型」(4.38.0 までの形)と、造形台に平らに置く面(底面や上面)に抜く「横型」である。横型は、輪のない文字には橋を入れず、輪のある文字には輪ごとに輪の縁を2か所で切る直線の橋だけを入れる。縦型のために丸い画の上を平らにした所と、画を切り欠いた所は、公式の輪郭に戻した。横型は、立てた側面には使わない。
