@@ -3,7 +3,7 @@
 概要 / Description: Web版 index.html から、画像と音源を内蔵した単一ファイル版 5garashi_identity_vX_Y_Z.html を生成する。番号は VERSION から付ける(第12条 12-3・12-7 (5))
 作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
 作成日 / Created: 2026-10-08
-最終更新 / Last updated: 2026-12-22
+最終更新 / Last updated: 2026-12-29
 ライセンス / License: MIT
 SPDX-License-Identifier: MIT
 
@@ -27,6 +27,10 @@ EMBED = [
     ("assets/5garashi_logotype_name_stencil_flat_outlined.svg", "image/svg+xml"),
     ("assets/5garashi_logotype_en_stencil_flat_outlined.svg", "image/svg+xml"),
     ("assets/5garashi_stencil_alphabet_flat.svg", "image/svg+xml"),
+    ("assets/5garashi_logotype_ja_stencil_outlined.svg", "image/svg+xml"),
+    ("assets/5garashi_logotype_ja_stencil_flat_outlined.svg", "image/svg+xml"),
+    ("assets/5garashi_stencil_katakana.svg", "image/svg+xml"),
+    ("assets/5garashi_stencil_katakana_flat.svg", "image/svg+xml"),
     ("assets/5garashi_theme.mp3", "audio/mpeg"),
     ("assets/5garashi_light_steps.mp3", "audio/mpeg"),
 ]
@@ -48,6 +52,12 @@ def main() -> int:
             return 1
         data = base64.b64encode((ROOT / rel).read_bytes()).decode("ascii")
         src = src.replace(ref, f'src="data:{mime};base64,{data}"')
+
+    # EMBED への足し忘れを止める / Stop if an asset was left out of EMBED
+    left = re.findall(r'src="(assets/[^"]+)"', src)
+    if left:
+        print(f"内蔵されていないアセットがあります。EMBED に足してください: {left}", file=sys.stderr)
+        return 1
 
     src = re.sub(
         r"ファイル名 / File: index\.html[^\n]*",

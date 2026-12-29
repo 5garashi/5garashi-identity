@@ -3,6 +3,13 @@
 アイデンティティ運用仕様の改版履歴。第8条 8-5 に従い、版番号・更新日・変更内容で管理する。新しい版を上に書く。
 Revision history of the Identity Operating Rules, managed by version, date, and changes (Art. 8-5). Newest first.
 
+## 4.40.2 — 2026-12-29
+
+- 縦型の「計」「事」で、縦の画に沿う橋を、縦の画の側面に接する、どれも同じ太さのまっすぐな橋にそろえた(3-9 (2))。横型は変えていない。
+  In the upright type of 計 and 事, the bridges that run alongside the vertical strokes were made uniform: straight, all of the same thickness, and flush against the sides of those strokes (3-9 (2)). The flat type is unchanged.
+- 単一ファイル版に、日本語の2行とカタカナのステンシルの図(4つ)が内蔵されず、単独で開くと表示されなかったのを直した。
+  Fixed the single-file edition: the four stencil figures for the Japanese two-line form and katakana were not embedded, so they did not appear when the file was opened on its own.
+
 ## 4.40.1 — 2026-12-29
 
 - 「設」「務」の縦の橋を斜めに変更した。

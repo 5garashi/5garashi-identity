@@ -3,7 +3,7 @@
   概要 / Description: Identityの文書と配布物の確認方法
   作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
   作成日 / Created: 2026-11-05
-  版 / Version: 4.40.0
+  版 / Version: 4.40.2
   ライセンス / License: CC BY-ND 4.0
   SPDX-License-Identifier: CC-BY-ND-4.0
 -->
@@ -17,6 +17,14 @@
 - 版：python tools/check_version.py、python tools/check_version.py --self-test、git diff --checkを実行する。変更していない文書の版は維持する。
 - 共有の道具とワークフロー(12-7 (19)):tools/check_version.py か .github/workflows/shared-*.yml を変えたときは、プルリクエストで tools-check.yml(自己試験と、共有のワークフローを本リポジトリで動かす試験)が通ることを確かめる。12-7 (18)(19) (d) の互換の対象(コマンドと引数・出力の形、ワークフローのファイル名・入力・権限・ジョブの名前)を変えていないことを差分で確かめる。
 - 表示：公開後、日英の追加項と版番号を確認する。表示の目視・狭い幅など未実施の項目は明記する。
+
+## 4.40.2の確認記録
+
+- 形:差し替えたのは日本語2行の縦型(5garashi_logotype_ja_stencil_outlined.svg)だけ。stencilFonts 0.6.2 で書き出した。形が変わったのは「計」「事」の縦の画に沿う橋とその周りだけで、ほかの字と横型は変わっていない。幅 230・300 mm の検査に合格。幅 230 mm の見本の板は、左右に切って、寝かせた向き・立てた向きとも Bambu Studio のスライスで警告なし。
+- 配布物:単一ファイル版に、日本語の2行とカタカナの4つのアセットが 4.40.0 から内蔵されていなかったのを直した。tools/build_standalone.py は、内蔵されないアセットが残ると止まる。index.html が参照するすべてのアセットが内蔵され、元のファイルと一致することを確かめた。
+- 版検査、自己試験、Web 版と単一ファイル版の照合、差分検査を実施。
+- 訳:3-9 (2) と、改版履歴の橋の文を別の AI(Muse。Copilot は月の枠切れ)に見てもらい、同じ太さの対象、flush with の言い方、3項の形の3点を直した。4.40.0 からある文(each、would otherwise)への指摘は、本版の範囲外として直さなかった。単一ファイル版の修正の文は、見直しの後に足したため見てもらっていない。
+- 未実施:縦型の日本語2行の実物の印刷と、橋の強度の測定。
 
 ## 4.40.0の確認記録
 
